@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "description": "Mengerjakan Tugas Matematika",
+    "priority": 1,
+    "category": "default",
+    "status": "pending",
+    "created_at": "2025-11-07T20:51:00.917034",
+    "completed_at": null,
+    "due_date": "2025-11-25",
+    "notes": ""
+  },
+  {
+    "id": 2,
+    "description": "Membersihkan Kamar Mandi",
+    "priority": 2,
+    "category": "default",
+    "status": "pending",
+    "created_at": "2025-11-07T20:52:05.743111",
+    "completed_at": null,
+    "due_date": "2025-11-29",
+    "notes": "Harus Dikerjakan"
+  },
+  {
+    "id": 3,
+    "description": "Melihat Konser Kahitna",
+    "priority": 4,
+    "category": "opsional",
+    "status": "completed",
+    "created_at": "2025-11-07T20:53:16.204622",
+    "completed_at": "2025-11-07T20:55:42.621414",
+    "due_date": "2025-11-19",
+    "notes": ""
+  },
+  {
+    "id": 4,
+    "description": "Belajar Bahasa Pemograman Baru",
+    "priority": 3,
+    "category": "opsional",
+    "status": "pending",
+    "created_at": "2025-11-07T20:54:26.882166",
+    "completed_at": null,
+    "due_date": "2025-12-29",
+    "notes": ""
+  },
+  {
+    "id": 5,
+    "description": "Menyapu rumah",
+    "priority": 1,
+    "category": "Umum",
+    "status": "pending",
+    "created_at": "2025-11-07T21:10:24.366944",
+    "completed_at": null,
+    "due_date": "2025-11-20",
+    "notes": ""
+  },
+  {
+    "id": 6,
+    "description": "Mengerjakan PR",
+    "priority": 1,
+    "category": "default",
+    "status": "completed",
+    "created_at": "2025-11-07T21:11:03.990139",
+    "completed_at": "2025-11-07T21:13:54.303602",
+    "due_date": "2025-11-17",
+    "notes": ""
+  },
+  {
+    "id": 7,
+    "description": "Membersihkan Kamar",
+    "priority": 2,
+    "category": "default",
+    "status": "pending",
+    "created_at": "2025-11-07T21:12:30.714359",
+    "completed_at": null,
+    "due_date": "2025-12-01",
+    "notes": "Dikumpulkan senin"
+  },
+  {
+    "id": 8,
+    "description": "Menonton TV",
+    "priority": 4,
+    "category": "opsional",
+    "status": "pending",
+    "created_at": "2025-11-07T21:12:58.112961",
+    "completed_at": null,
+    "due_date": "",
+    "notes": ""
+  }
+]
